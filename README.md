@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hey there 👋 I'm Hamit Erdem
+
+- 🎓 Software Engineering student at İstanbul Sabahattin Zaim University
+- 🤟 Building a Turkish Sign Language translator
+- 🌍 Turkish · English · Bosnian
+  
+# ✨ Darkest time of the day, is the closest to sunrise..
 
 <!--
 **HEYildirim/HEYildirim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
